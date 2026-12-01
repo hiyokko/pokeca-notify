@@ -1208,17 +1208,17 @@
       "first_seen_at": "2026-11-06T17:46:20.570362+09:00"
     },
     "ポケモンセンターオンライン:30thcelebration:lottery": {
-      "status": "closed",
-      "start": "2026-09-11T16:00:00+09:00",
-      "end": "2026-09-16T16:59:00+09:00",
+      "status": "open",
+      "start": "2026-12-01T14:00:00+09:00",
+      "end": "2026-12-07T16:59:00+09:00",
       "title": "拡張パック『30th CELEBRATION』",
-      "last_observed": "2026-11-30T14:31:34.412828+09:00",
-      "notified": false,
-      "notified_end": null,
-      "round_label": "第3回目",
-      "source": "ポケゲトちゃんねる",
-      "source_url": "https://pokemon-infomation.com/latest-information-celebration-collection/",
-      "period": "9月11日(金)16時00分~9月16日(水)16時59分",
+      "last_observed": "2026-12-01T21:13:51.638684+09:00",
+      "notified": true,
+      "notified_end": "2026-12-07T16:59:00+09:00",
+      "round_label": "",
+      "source": "ポケモンセンター公式FAQ",
+      "source_url": "https://www.support.pokemoncenter-online.com/%E3%80%9012%E6%9C%881%E6%97%A5%EF%BC%88%E7%81%AB%EF%BC%89%EF%BD%9E12%E6%9C%887%E6%97%A5%EF%BC%88%E6%9C%88%EF%BC%89%E5%BF%9C%E5%8B%9F%E5%8F%97%E4%BB%98%E3%80%91%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0%20MEGA%20%E6%8B%A1%E5%BC%B5%E3%83%91%E3%83%83%E3%82%AF%E3%80%8C30th%20CELEBRATION%E3%80%8DBOX%E3%81%AE%E6%8A%BD%E9%81%B8%E8%B2%A9%E5%A3%B2-6b0559a61c51293dad0bcc79",
+      "period": "12月1日(火)14時00分~12月7日(月)16時59分",
       "first_seen_at": "2026-11-07T11:23:08.950596+09:00"
     },
     "Amazon:ストームエメラルダ:lottery": {
@@ -1672,6 +1672,39 @@
       "source_url": "https://pokemon-infomation.com/latest-information-hadou/",
       "period": "11月6日(金)~11月10日(火)16時59分",
       "first_seen_at": "2026-11-06T17:46:20.570362+09:00"
+    },
+    "toretoku:psa:2026-12-01": {
+      "title": "ポケモンPSAオリパ1",
+      "sale_date": "2026-12-01",
+      "published": "2026-12-01T12:00:13+09:00",
+      "post_id": "27558",
+      "url": "https://www.toretoku.jp/blog/notice/post-27558/",
+      "source": "トレトク公式ブログ",
+      "retailer": "トレトク",
+      "details": "販売価格: 10,000円\n販売個数: 110個\n個数制限: お一人様3個まで",
+      "status": "announced"
+    },
+    "toretoku:psa:2026-12-07": {
+      "title": "ポケモンPSAオリパ2",
+      "sale_date": "2026-12-07",
+      "published": "2026-12-01T12:00:13+09:00",
+      "post_id": "27558",
+      "url": "https://www.toretoku.jp/blog/notice/post-27558/",
+      "source": "トレトク公式ブログ",
+      "retailer": "トレトク",
+      "details": "販売価格: 10,000円\n販売個数: 110個\n個数制限: お一人様3個まで",
+      "status": "announced"
+    },
+    "toretoku:psa:2026-12-14": {
+      "title": "ポケモンカードPSA10オリパ 3",
+      "sale_date": "2026-12-14",
+      "published": "2026-12-01T12:00:13+09:00",
+      "post_id": "27558",
+      "url": "https://www.toretoku.jp/blog/notice/post-27558/",
+      "source": "トレトク公式ブログ",
+      "retailer": "トレトク",
+      "details": "販売価格: 10,000円\n販売個数: 110個\n個数制限: お一人様3個まで",
+      "status": "announced"
     }
   },
   "initialized_sources": [
